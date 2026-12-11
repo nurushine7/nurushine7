@@ -51,4 +51,5 @@ monitoring and network troubleshooting.
 ## Contact
 
 [Email](mailto:nurushine7@gmail.com) |
-[LinkedIn](https://www.linkedin.com/in/nurudeen-oyedepo-619117235)
+[LinkedIn](https://www.linkedin.com/in/nurudeen-oyedepo-619117235) |
+[Portfolio](https://nurudeen-oyedepo-portfolio.pages.dev/)
